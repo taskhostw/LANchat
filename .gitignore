@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+
+# Build output (ship the .exe through GitHub Releases, not the repo)
+build/
+dist/
+*.spec
+*.exe
+*.zip
+
+# Local settings & received files
+chat_config.json
+config.json
+Gelen_Dosyalar/
+*.part
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/

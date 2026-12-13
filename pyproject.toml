@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lanchat"
+dynamic = ["version"]
+description = "Peer-to-peer terminal chat with verified file transfer for your local network."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["chat", "lan", "file-transfer", "socket", "terminal"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Topic :: Communications :: Chat",
+    "Topic :: Communications :: File Sharing",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pyinstaller>=6"]
+
+[project.scripts]
+lanchat = "lanchat.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "lanchat.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["lanchat*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
