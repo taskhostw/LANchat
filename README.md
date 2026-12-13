@@ -1,6 +1,6 @@
 # LAN Chat
 
-[![CI](https://github.com/taskhostw/lan-chat/actions/workflows/ci.yml/badge.svg)](https://github.com/taskhostw/lan-chat/actions/workflows/ci.yml)
+[![CI](https://github.com/taskhostw/LANchat/actions/workflows/ci.yml/badge.svg)](https://github.com/taskhostw/LANchat/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -33,8 +33,8 @@ Download `lanchat.exe` from the [Releases](../../releases) page and run it. No P
 Requires Python 3.9+.
 
 ```bash
-git clone https://github.com/taskhostw/lan-chat.git
-cd lan-chat
+git clone https://github.com/taskhostw/LANchat.git
+cd LANchat
 python -m lanchat
 ```
 
@@ -140,7 +140,7 @@ with earlier versions of this app.
 ## Project structure
 
 ```text
-lan-chat/
+LANchat/
 ├── lanchat/
 │   ├── __main__.py   # python -m lanchat entry point
 │   ├── cli.py        # menu, prompt loop, file dialog (the only UI code)

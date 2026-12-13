@@ -1,6 +1,6 @@
 # LAN Chat
 
-[![CI](https://github.com/taskhostw/lan-chat/actions/workflows/ci.yml/badge.svg)](https://github.com/taskhostw/lan-chat/actions/workflows/ci.yml)
+[![CI](https://github.com/taskhostw/LANchat/actions/workflows/ci.yml/badge.svg)](https://github.com/taskhostw/LANchat/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -33,8 +33,8 @@ Sunucu yok, hesap yok, üçüncü parti paket yok: bir taraf dinler, diğeri ba�
 Python 3.9+ gerekir.
 
 ```bash
-git clone https://github.com/taskhostw/lan-chat.git
-cd lan-chat
+git clone https://github.com/taskhostw/LANchat.git
+cd LANchat
 python -m lanchat
 ```
 
@@ -106,7 +106,7 @@ sürümleriyle uyumludur.
 ## Proje yapısı
 
 ```text
-lan-chat/
+LANchat/
 ├── lanchat/
 │   ├── __main__.py   # python -m lanchat giriş noktası
 │   ├── cli.py        # menü, komut döngüsü, dosya penceresi (tek arayüz kodu)
