@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/thumbnail.png" alt="LAN Chat — doğrulamalı dosya aktarımlı peer-to-peer terminal sohbeti" width="100%">
+  <img src="docs/assets/thumbnail.png" alt="LAN Chat: doğrulamalı dosya aktarımlı peer-to-peer terminal sohbeti" width="100%">
 </p>
 
 <p align="center">
@@ -242,3 +242,12 @@ LAN Chat **güvenilir yerel ağlar** için tasarlanmıştır.
 ## 📄 Lisans
 
 [MIT](LICENSE)
+
+## 👤 Yazar
+
+**Behçet Akbulut**, yapay zekâ ve full-stack yazılım geliştirici.
+
+- Proje sayfası: [behcet.tr/projeler/lanchat](https://behcet.tr/projeler/lanchat)
+- Web sitesi: [behcet.tr](https://behcet.tr)
+- LinkedIn: [linkedin.com/in/behcet-akbulut](https://www.linkedin.com/in/behcet-akbulut)
+- GitHub: [github.com/taskhostw](https://github.com/taskhostw)

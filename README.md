@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/thumbnail.png" alt="LAN Chat — peer-to-peer terminal chat with verified file transfer" width="100%">
+  <img src="docs/assets/thumbnail.png" alt="LAN Chat: peer-to-peer terminal chat with verified file transfer" width="100%">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>Talk to a machine on your network and send it files — no server, no accounts, no packages to install.</b><br>
+  <b>Talk to a machine on your network and send it files: no server, no accounts, no packages to install.</b><br>
   One side listens, the other connects. Every file is checked with SHA-256 before it is saved.
 </p>
 
@@ -70,7 +70,7 @@
 <p align="center">
   <img src="docs/assets/chat.png" alt="Two terminals: mehmet (server) and ayse (client) chatting and transferring rapor.pdf" width="100%">
   <br>
-  <sub>Chat and file transfer between two machines — server on the left, client on the right.</sub>
+  <sub>Chat and file transfer between two machines: server on the left, client on the right.</sub>
 </p>
 
 <p align="center">
@@ -86,11 +86,11 @@
 
 ## 🚀 Quick start
 
-### Option A — Windows executable
+### Option A: Windows executable
 
 Download **`lanchat.exe`** from the [latest release](https://github.com/taskhostw/LANchat/releases/latest) and run it. No Python needed.
 
-### Option B — From source
+### Option B: From source
 
 Requires Python 3.10 or newer.
 
@@ -109,7 +109,7 @@ On Windows you can also double-click `run.bat`.
 3. Chat. Type `/dosya` to send a file.
 
 Both machines must be on the same network and the server's firewall must allow the port
-(Windows asks the first time — allow it for *private* networks).
+(Windows asks the first time; allow it for *private* networks).
 
 ## ⌨️ Commands
 
@@ -227,7 +227,7 @@ LAN Chat is designed for **trusted local networks**.
   while the server is waiting, and anyone on the path can read the traffic. Do not use it over the internet or
   on untrusted Wi-Fi. For remote use, put it inside a VPN or an SSH tunnel.
 - Incoming files are accepted automatically. They are confined to the download folder and never overwrite existing
-  files, but they do use disk space — only connect to people you trust.
+  files, but they do use disk space; only connect to people you trust.
 - One peer at a time; IPv4 only.
 
 ## 🩺 Troubleshooting
@@ -242,3 +242,12 @@ LAN Chat is designed for **trusted local networks**.
 ## 📄 License
 
 [MIT](LICENSE)
+
+## 👤 Author
+
+**Behçet Akbulut**, AI operator and full-stack developer.
+
+- Project page: [behcet.tr/en/projects/lanchat](https://behcet.tr/en/projects/lanchat)
+- Website: [behcet.tr](https://behcet.tr)
+- LinkedIn: [linkedin.com/in/behcet-akbulut](https://www.linkedin.com/in/behcet-akbulut)
+- GitHub: [github.com/taskhostw](https://github.com/taskhostw)
