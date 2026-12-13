@@ -1,36 +1,97 @@
-# LAN Chat
+<p align="center">
+  <img src="docs/assets/thumbnail.png" alt="LAN Chat — doğrulamalı dosya aktarımlı peer-to-peer terminal sohbeti" width="100%">
+</p>
 
-[![CI](https://github.com/taskhostw/LANchat/actions/workflows/ci.yml/badge.svg)](https://github.com/taskhostw/LANchat/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.10%2B-blue)
-![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
-![License](https://img.shields.io/badge/license-MIT-green)
+<p align="center">
+  <a href="https://github.com/taskhostw/LANchat/actions/workflows/ci.yml"><img src="https://github.com/taskhostw/LANchat/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/taskhostw/LANchat/releases/latest"><img src="https://img.shields.io/github/v/release/taskhostw/LANchat?color=2dd4bf" alt="Son sürüm"></a>
+  <img src="https://img.shields.io/badge/python-3.10%2B-818cf8" alt="Python 3.10+">
+  <img src="https://img.shields.io/badge/ba%C4%9F%C4%B1ml%C4%B1l%C4%B1k-yok-4ade80" alt="Bağımlılık yok">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/lisans-MIT-lightgrey" alt="MIT lisansı"></a>
+</p>
 
-Yerel ağınız için **doğrulamalı dosya aktarımı** olan, küçük, uçtan uca (peer-to-peer) bir terminal sohbet uygulaması.
-Sunucu yok, hesap yok, üçüncü parti paket yok: bir taraf dinler, diğeri bağlanır, konuşursunuz.
+<p align="center">
+  <b>Ağınızdaki bir bilgisayarla konuşun, dosya gönderin: sunucu yok, hesap yok, kurulacak paket yok.</b><br>
+  Bir taraf dinler, diğeri bağlanır. Her dosya kaydedilmeden önce SHA-256 ile doğrulanır.
+</p>
 
-> 🇬🇧 English documentation: [README.md](README.md)
+<p align="center">
+  <a href="#features">Özellikler</a> ·
+  <a href="#screenshots">Ekran görüntüleri</a> ·
+  <a href="#quick-start">Hızlı başlangıç</a> ·
+  <a href="#how-it-works">Nasıl çalışır</a> ·
+  <a href="#security">Güvenlik</a> ·
+  <a href="README.md">🇬🇧 English</a>
+</p>
 
-## Özellikler
+---
 
-- LAN üzerinde TCP ile **birebir sohbet** (varsayılan port `54321`).
-- Yerel dosya seçici (`/dosya`) veya yol vererek (`/dosya C:\klasor\dosya.zip`) **iki yönlü dosya gönderimi**.
-- **Bütünlük kontrolü**: her dosya SHA-256 özetiyle gelir; bozuk veya yarım kalan dosya reddedilir ve kaydedilmez.
-- **Güvenli tasarım**: gelen dosya adları temizlenir (klasör dışına yazma ve Windows'un ayrılmış adları engellenir),
-  var olan dosyaların üzerine yazılmaz (`dosya (1).uzanti`), veri önce `.part` dosyasına yazılır.
-- **Terminal güvenliği**: karşı taraftan gelen mesajlardaki kontrol karakterleri temizlenir.
-- **Büyük dosyalar** 64 KiB parçalarla akıtılır; bellek kullanımı dosya boyutundan bağımsızdır.
-- **Sıfır bağımlılık**: yalnızca standart kütüphane (`tkinter` sadece isteğe bağlı dosya penceresi için).
-- Ayarlar proje klasörünün dışında, kullanıcıya özel saklanır.
+<a id="features"></a>
 
-## Hızlı başlangıç
+## ✨ Özellikler
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💬 Birebir sohbet</h3>
+      LAN üzerinde iki makine arasında düz TCP. Araya giren bir şey yok, kayıt olmak gerekmiyor.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📁 İki yönlü dosya gönderimi</h3>
+      Yerel dosya seçiciyle (<code>/dosya</code>) veya yol vererek gönderin. Her boyuttaki dosya 64 KiB parçalarla akar, bellek kullanımı sabit kalır.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>✅ Doğrulanmış teslimat</h3>
+      Her dosya SHA-256 özetiyle gelir. Bozuk veya yarım kalan dosya reddedilir ve klasörünüze hiç girmez.
+    </td>
+    <td valign="top">
+      <h3>🛡️ Tasarımdan güvenli</h3>
+      Gelen adlar temizlenir (klasör dışına yazma ve Windows'un ayrılmış adları engellenir), var olan dosyaların üzerine yazılmaz, veri önce <code>.part</code> dosyasına yazılır.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🧼 Terminal güvenliği</h3>
+      Karşı taraftan gelen mesajlardaki kontrol karakterleri temizlenir; terminalinize kaçış dizisi enjekte edilemez.
+    </td>
+    <td valign="top">
+      <h3>📦 Sıfır bağımlılık</h3>
+      Yalnızca Python standart kütüphanesi (<code>tkinter</code> sadece isteğe bağlı dosya penceresi için). Ya da tek dosyalık <code>.exe</code>'yi indirin.
+    </td>
+  </tr>
+</table>
+
+<a id="screenshots"></a>
+
+## 🖼️ Ekran görüntüleri
+
+<p align="center">
+  <img src="docs/assets/chat.png" alt="İki terminal: mehmet (sunucu) ve ayse (istemci) sohbet edip rapor.pdf dosyasını aktarıyor" width="100%">
+  <br>
+  <sub>İki makine arasında sohbet ve dosya aktarımı: solda sunucu, sağda istemci.</sub>
+</p>
+
+<p align="center">
+  <img src="docs/assets/menu.png" alt="LAN Chat ana menüsü ve sunucuya bağlanma" width="62%">
+  <br>
+  <sub>Ana menü: sunucu ol, istemci ol veya ayarları düzenle.</sub>
+</p>
+
+> Ekran görüntüleri, çalışan iki kopyanın gerçek çıktısından üretilmiştir; adlar, adresler ve yollar örnek değerlerdir.
+
+<a id="quick-start"></a>
+
+## 🚀 Hızlı başlangıç
 
 ### Seçenek A: Windows çalıştırılabilir dosyası
 
-[Releases](../../releases) sayfasından `lanchat.exe` dosyasını indirip çalıştırın. Python gerekmez.
+[Son sürümden](https://github.com/taskhostw/LANchat/releases/latest) **`lanchat.exe`** dosyasını indirip çalıştırın. Python gerekmez.
 
 ### Seçenek B: Kaynak koddan
 
-Python 3.10+ gerekir.
+Python 3.10 veya üstü gerekir.
 
 ```bash
 git clone https://github.com/taskhostw/LANchat.git
@@ -49,7 +110,7 @@ Windows'ta `run.bat` dosyasına çift tıklamanız da yeterlidir.
 İki makine de aynı ağda olmalı ve sunucu tarafında güvenlik duvarı portu açmalıdır
 (Windows ilk çalıştırmada sorar; *özel ağlar* için izin verin).
 
-## Komutlar
+## ⌨️ Komutlar
 
 | Komut            | Ne yapar                                   |
 | ---------------- | ------------------------------------------ |
@@ -61,7 +122,7 @@ Windows'ta `run.bat` dosyasına çift tıklamanız da yeterlidir.
 Gelen dosyalar varsayılan olarak `~/Downloads/LANChat` klasörüne kaydedilir
 (**Ayarları Düzenle** ile değiştirilebilir).
 
-## Yapılandırma
+## ⚙️ Yapılandırma
 
 Ayarlar kullanıcı profilinizdeki bir JSON dosyasında tutulur:
 
@@ -81,11 +142,23 @@ Konumu `LANCHAT_CONFIG` ortam değişkeniyle değiştirebilirsiniz.
 }
 ```
 
-## Nasıl çalışır
+<a id="how-it-works"></a>
 
-Dosya gönderen taraf önce dosyanın SHA-256 özetini hesaplar ve `{ad, boyut, sha256}` bilgisini yollar. Alan taraf adı
-temizler, `ad.part` dosyası açar, gelen 64 KiB'lık parçaları yazarken özeti de günceller. Boyut ve özet tutarsa `.part`
-dosyası asıl adına çevrilir; tutmazsa silinir ve kullanıcıya hata gösterilir.
+## 🔧 Nasıl çalışır
+
+```mermaid
+sequenceDiagram
+    participant G as Gönderen
+    participant A as Alıcı
+    G->>G: Dosyanın SHA-256 özeti
+    G->>A: FILE_META {ad, boyut, sha256}
+    A->>A: adı temizle, ad.part aç
+    loop 64 KiB parçalar
+        G->>A: FILE_DATA baytlar
+        A->>A: yaz + özeti güncelle
+    end
+    A->>A: boyut ve SHA-256 tuttu mu? .part dosyasını asıl adına çevir
+```
 
 Tüm trafik tek bir TCP akışında, uzunluk önekli paketlerle taşınır:
 
@@ -103,7 +176,7 @@ Paket boyutları sınırlıdır (metin/üst veri için 64 KiB, dosya parçası i
 sınırsız bellek ayırmasını sağlayamaz. `sha256` alanı isteğe bağlıdır, bu sayede protokol uygulamanın önceki
 sürümleriyle uyumludur.
 
-## Proje yapısı
+### Proje yapısı
 
 ```text
 LANchat/
@@ -116,6 +189,7 @@ LANchat/
 │   ├── network.py    # dinleme / bağlanma / yerel IP bulma
 │   └── config.py     # kullanıcıya özel ayarlar
 ├── tests/            # pytest (gerçek loopback TCP, büyük dosya, kötü niyetli taraf)
+├── docs/assets/      # README görselleri (ve HTML kaynakları)
 ├── scripts/          # build_exe.ps1 (PyInstaller)
 ├── .github/workflows # CI ve sürüm otomasyonu
 ├── run.bat           # Windows başlatıcı
@@ -125,12 +199,15 @@ LANchat/
 Bağımlılık yönü tek taraflıdır: `cli → session → transfer → protocol`; `network` ve `config` yaprak modüllerdir.
 Yalnızca `cli.py` ekrana yazar ve girdi okur; geri kalanı test etmek ve yeniden kullanmak kolaydır.
 
-## Geliştirme
+## 🧪 Geliştirme
 
 ```bash
 pip install pytest
 python -m pytest
 ```
+
+Testler gerçek loopback TCP bağlantılarıyla çalışır: çok megabaytlık aktarımlar, boş dosyalar, Unicode adlar,
+kötü niyetli dosya adları, yarım paketler ve aktarım ortasında kopan taraflar.
 
 Bağımsız Windows çalıştırılabilir dosyası üretmek için:
 
@@ -140,7 +217,9 @@ powershell -File scripts/build_exe.ps1   # -> dist/lanchat.exe
 
 `v3.1.0` gibi bir etiket (tag) gönderdiğinizde GitHub Actions testleri çalıştırır, `lanchat.exe` üretir ve sürüm olarak yayımlar.
 
-## Güvenlik notları
+<a id="security"></a>
+
+## 🔒 Güvenlik notları
 
 LAN Chat **güvenilir yerel ağlar** için tasarlanmıştır.
 
@@ -151,7 +230,7 @@ LAN Chat **güvenilir yerel ağlar** için tasarlanmıştır.
   disk alanı kullanır; yalnızca güvendiğiniz kişilerle bağlanın.
 - Aynı anda tek kişi; yalnızca IPv4.
 
-## Sorun giderme
+## 🩺 Sorun giderme
 
 | Belirti | Çözüm |
 | ------- | ----- |
@@ -160,6 +239,6 @@ LAN Chat **güvenilir yerel ağlar** için tasarlanmıştır.
 | Dosya penceresi açılmıyor | `/dosya <yol>` kullanın (uygulama yol da sorar). |
 | Windows'ta bozuk karakterler | Windows Terminal kullanın veya `cmd` içinde `chcp 65001` çalıştırın. |
 
-## Lisans
+## 📄 Lisans
 
 [MIT](LICENSE)

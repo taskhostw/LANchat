@@ -1,0 +1,56 @@
+<!doctype html><meta charset=utf-8><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1400px;height:560px;overflow:hidden}
+body{position:relative;font-family:'Segoe UI Variable Display','Segoe UI',sans-serif;color:#eef1fb;
+ background:radial-gradient(760px 520px at 0% 0%,rgba(45,212,191,.22),transparent 62%),
+            radial-gradient(820px 620px at 100% 100%,rgba(129,140,248,.30),transparent 62%),
+            linear-gradient(135deg,#080c1a 0%,#0d1430 100%)}
+body:before{content:"";position:absolute;inset:0;
+ background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:26px 26px;
+ -webkit-mask-image:linear-gradient(90deg,#000 0%,transparent 70%);mask-image:linear-gradient(90deg,#000 0%,transparent 70%)}
+.left{position:absolute;left:84px;top:0;bottom:0;width:640px;display:flex;flex-direction:column;justify-content:center}
+.brand{display:flex;align-items:center;gap:18px;margin-bottom:26px}
+.logo{width:64px;height:64px;border-radius:18px;background:linear-gradient(135deg,#2dd4bf,#818cf8);display:grid;place-items:center;
+ box-shadow:0 12px 34px -8px rgba(45,212,191,.55)}
+.logo svg{width:36px;height:36px}
+h1{font-size:104px;line-height:1;font-weight:700;letter-spacing:-3px;
+ background:linear-gradient(90deg,#fff 0%,#b8f5ec 55%,#c7cbff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{margin-top:22px;font-size:28px;line-height:1.35;color:#b4bddb;font-weight:400;max-width:600px}
+.tag b{color:#fff;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.chip{font-size:16px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.14);
+ background:rgba(255,255,255,.05);color:#d7dcf1;display:flex;align-items:center;gap:8px}
+.chip i{width:7px;height:7px;border-radius:50%;background:#2dd4bf;box-shadow:0 0 8px #2dd4bf}
+.url{position:absolute;left:84px;bottom:34px;font-family:'Cascadia Mono',Consolas,monospace;font-size:15px;color:#7f89ad}
+.win{position:absolute;right:62px;top:92px;width:600px;border-radius:14px;overflow:hidden;background:#0b0e1a;
+ border:1px solid #2a3150;box-shadow:0 40px 80px -24px rgba(0,0,0,.8),0 0 70px -10px rgba(129,140,248,.35);transform:rotate(1.6deg)}
+.bar{height:42px;background:#141829;border-bottom:1px solid #222842;display:flex;align-items:center;padding-left:12px}
+.tab{display:flex;gap:9px;align-items:center;height:34px;margin-top:8px;padding:0 16px;background:#0b0e1a;border-radius:9px 9px 0 0;font-size:13px;color:#cfd5ea}
+.tab i{width:9px;height:9px;border-radius:50%;background:#2dd4bf;box-shadow:0 0 8px #2dd4bf}
+pre{font-family:'Cascadia Mono',Consolas,monospace;font-size:16px;line-height:26px;padding:18px 22px 20px;color:#d5d9e8;white-space:pre}
+.ok{color:#4ade80}.sys{color:#22d3ee}.dim{color:#8f99ba}.nick{color:#c4b5fd;font-weight:600}.pr{color:#2dd4bf}.t{color:#fff;font-weight:600}
+.bar2{display:flex;align-items:center;gap:12px;margin:8px 0 2px}
+.track{flex:1;height:10px;border-radius:6px;background:#1c2240;overflow:hidden}
+.track i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#2dd4bf,#818cf8);border-radius:6px}
+.pct{color:#facc15;font-family:'Cascadia Mono',Consolas,monospace;font-size:15px}
+.badge{position:absolute;right:46px;top:430px;display:flex;align-items:center;gap:10px;padding:12px 20px;border-radius:14px;
+ background:rgba(12,18,38,.92);border:1px solid rgba(74,222,128,.45);color:#c8f7d9;font-size:18px;font-weight:600;
+ box-shadow:0 18px 40px -12px rgba(0,0,0,.7),0 0 30px -6px rgba(74,222,128,.35)}
+.badge svg{width:22px;height:22px}
+</style><body>
+<div class="left">
+ <div class="brand"><div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#06101f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg></div></div>
+ <h1>LAN Chat</h1>
+ <p class="tag">Peer-to-peer terminal chat with <b>verified file transfer</b> for your local network.</p>
+ <div class="chips"><span class="chip"><i></i>Direct TCP · no server</span><span class="chip"><i></i>Zero dependencies</span><span class="chip"><i></i>Python 3.10+</span><span class="chip"><i></i>Windows · Linux</span></div>
+</div>
+<div class="url">github.com/taskhostw/LANchat</div>
+<div class="win"><div class="bar"><div class="tab"><i></i>LAN Chat — ayse</div></div>
+<pre><span class="nick">[mehmet]:</span> selam ayşe, dosyayı gönderebilirsin
+<span class="pr">Siz &gt; </span><span class="t">/dosya rapor.pdf</span>
+<span class="sys">[SİSTEM]</span> <span class="dim">'rapor.pdf' gönderime hazırlanıyor...</span>
+<div class="bar2"><div class="track"><i></i></div><span class="pct">%100</span></div><span class="sys">[SİSTEM]</span> <span class="dim">'rapor.pdf' gönderildi!</span>
+<span class="nick">[mehmet]:</span> geldi, teşekkürler
+<span class="pr">Siz &gt; </span><span class="t">rica ederim</span></pre></div>
+<div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>SHA-256 verified · 8.4 MB</div>
+</body>
