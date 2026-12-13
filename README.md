@@ -1,7 +1,7 @@
 # LAN Chat
 
 [![CI](https://github.com/taskhostw/LANchat/actions/workflows/ci.yml/badge.svg)](https://github.com/taskhostw/LANchat/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -30,7 +30,7 @@ Download `lanchat.exe` from the [Releases](../../releases) page and run it. No P
 
 ### Option B — From source
 
-Requires Python 3.9+.
+Requires Python 3.10+.
 
 ```bash
 git clone https://github.com/taskhostw/LANchat.git

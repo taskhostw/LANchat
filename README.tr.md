@@ -1,7 +1,7 @@
 # LAN Chat
 
 [![CI](https://github.com/taskhostw/LANchat/actions/workflows/ci.yml/badge.svg)](https://github.com/taskhostw/LANchat/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -30,7 +30,7 @@ Sunucu yok, hesap yok, üçüncü parti paket yok: bir taraf dinler, diğeri ba�
 
 ### Seçenek B: Kaynak koddan
 
-Python 3.9+ gerekir.
+Python 3.10+ gerekir.
 
 ```bash
 git clone https://github.com/taskhostw/LANchat.git
